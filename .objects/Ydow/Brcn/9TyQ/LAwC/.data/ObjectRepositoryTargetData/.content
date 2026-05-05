@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="i6wCESLPZUy1v0tLoW6DoA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/Shang-Chi_and_the_Legend_of_the_Ten_Rings" CVScreenId="020d77ce-2af3-4f09-b276-50d315ba15cd" CvElementArea="1510, 341, 21, 20" CvTextArea="1462, 341, 45, 18" CvTextArgument="Tools" CvType="ArrowButton" DesignTimeRectangle="1466, 327, 63, 44" DesignTimeScaleFactor="1.25" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' type='checkbox' class='vector-dropdown-checkbox ' aaname='Tools &amp;#x9;' /&gt;" Guid="f8ff6457-62ee-4e0f-b8e6-3946866d26cd" ImageBase64="" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Shang-Chi and the Legend of the Ten Rings - Wikipedia' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1352, 342, 94, 21" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ca-history' tag='SPAN' type='' class='' aaname='View history' check:innerText='View history' /&gt;" Guid="6bceed7d-800c-4b4d-8491-1bd357d41c58" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7fb84a7039cc78610a1977c0cb933a3e.png" xmlns="">0IazHaGx5-0adUjFuDUAV0A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

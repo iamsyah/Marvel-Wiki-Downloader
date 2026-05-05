@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="KK1K0bcps0ml8nDk934uzw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films" DesignTimeRectangle="344, 288, 109, 22" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='Phase_Four' tag='H4' type='' class='' aaname='Phase Four' check:innerText='Phase Four' /&gt;" Guid="d02c60da-013d-4583-b0d7-b8e06b315deb" ScopeSelectorArgument="&lt;html app='msedge.exe' title='List of Marvel Cinematic Universe films - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="344, 273, 1185, 42" FuzzySelectorArgument="&lt;webctrl type='' class='mw-heading mw-heading4' parentid='mw-content-text' tag='DIV' aaname='' check:innerText='Phase Four' /&gt;" Guid="356da2cb-383e-4ba1-88ef-6f18b1f8bec5" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e767b0bd7d0da50ed4bd5f7c0e467919.png" xmlns="">0BWG1MRnC70qu5Q4ly1JcZg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

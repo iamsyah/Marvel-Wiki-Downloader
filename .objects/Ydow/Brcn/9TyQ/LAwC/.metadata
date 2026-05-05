@@ -1,0 +1,14 @@
+﻿{
+  "Name": "View history",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "LAwC_Lg5KESn0x9KUiGGrQ",
+  "Reference": "3SxykvBvD0uhXt6I4iYMgw/LAwC_Lg5KESn0x9KUiGGrQ",
+  "ParentRef": "3SxykvBvD0uhXt6I4iYMgw/9TyQWVmZ5EK_xoMRlkqh1w",
+  "Created": "2026-04-30T00:55:43.7398197Z",
+  "Updated": "2026-04-30T00:55:43.7398197Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.18.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "unchecked",
+  "Type": "Element",
+  "TaxonomyType": "Checkbox",
+  "Id": "ckqMGN39tEajSlzwOAXRFw",
+  "Reference": "3SxykvBvD0uhXt6I4iYMgw/ckqMGN39tEajSlzwOAXRFw",
+  "ParentRef": "3SxykvBvD0uhXt6I4iYMgw/9TyQWVmZ5EK_xoMRlkqh1w",
+  "Created": "2026-04-29T07:23:52.816503Z",
+  "Updated": "2026-04-29T07:23:52.816503Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.18.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

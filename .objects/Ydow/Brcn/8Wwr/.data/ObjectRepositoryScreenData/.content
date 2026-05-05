@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="7PoYOW2jZ0-pLENX-bCd_w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 0, 0" Selector="&lt;html app='msedge.exe' title='Black Widow (2021 film) - Wikipedia' /&gt;" Url="en.wikipedia.org/wiki/Black_Widow_(2021_film)" />
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

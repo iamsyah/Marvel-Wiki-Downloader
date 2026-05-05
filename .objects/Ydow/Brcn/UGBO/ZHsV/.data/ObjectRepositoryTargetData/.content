@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="aUwA7KihgE6mFTkIoGFhjA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/w/index.php" DesignTimeRectangle="487, 626, 96, 22" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='oo-ui-labelElement-label' parentid='mw-content-text' tag='SPAN' type='' aaname='Download' check:innerText='Download' /&gt;" Guid="b94f701a-ec90-4e35-a386-2044aeb41943" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Download as PDF - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="471, 616, 128, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='oo-ui-inputWidget-input oo-ui-buttonElement-button' aaname='Download' check:innerText='Download' /&gt;" Guid="f9007a53-30cf-45d9-b8b6-64d01b625b22" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="230, 431, 369, 166" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='mw-content-text' tag='LABEL' type='' class='' aaname='' check:innerText='Download as PDF&amp;#xA;Black_Widow_(2021_film).pdf' /&gt;" Guid="b40fe151-eda5-4faf-8ec7-fd133b09dbc5" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="ab1e5bfd0dc14fecf0a16103d4dd5fee.png" xmlns="">0fqTzU19qF0GKOW7utxgOqw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download as PDF",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "sEQIAfSTu0yScWNGE0jrEw",
+  "Reference": "3SxykvBvD0uhXt6I4iYMgw/sEQIAfSTu0yScWNGE0jrEw",
+  "ParentRef": "3SxykvBvD0uhXt6I4iYMgw/8WwrIQKL9ECYkG0H7ZrP8A",
+  "Created": "2026-04-29T04:15:47.748783Z",
+  "Updated": "2026-04-29T04:15:47.748783Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.18.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

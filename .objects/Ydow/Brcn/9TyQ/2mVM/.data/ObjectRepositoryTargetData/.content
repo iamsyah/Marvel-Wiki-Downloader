@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YZm00HSGHUyIrENq6xh02A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/w/index.php" CVScreenId="aa512844-ec3e-4bf5-9026-ea012847422d" CvElementArea="468, 677, 132, 46" CvTextArea="486, 690, 98, 20" CvTextArgument="Download" CvType="Button" DesignTimeRectangle="487, 690, 96, 22" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='oo-ui-labelElement-label' parentid='mw-content-text' tag='SPAN' type='' /&gt;" Guid="0207b123-7ef3-4452-8d9e-c433a6d18b87" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Download as PDF - Wikipedia' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="471, 680, 128, 43" ElementType="Button" FuzzySelectorArgument="&lt;webctrl tag='BUTTON' type='submit' class='oo-ui-inputWidget-input oo-ui-buttonElement-button' aaname='Download' check:innerText='Download' /&gt;" Guid="5dfdd9c2-db4a-4982-9f49-a86a3497e0a0" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="2ad1b6799883a89bda1becfd4fd0a76a.png" xmlns="">0Fh1rLsM_DUm245yZh6_W2w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

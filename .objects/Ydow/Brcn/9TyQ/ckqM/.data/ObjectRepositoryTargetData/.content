@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="iKkjzn_xR0iMIUi6pVnPvw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/Black_Widow_(2021_film)" CVScreenId="a3c4daff-563a-4a65-821a-b744a2ee883f" CvElementArea="1421, 270, 16, 16" CvTextArea="1382, 272, 35, 13" CvTextArgument="Tools" CvType="ArrowButton" DesignTimeRectangle="1384, 259, 51, 34" DesignTimeScaleFactor="1" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' type='checkbox' class='vector-dropdown-checkbox ' aaname='Tools &amp;#x9;' /&gt;" Guid="72ec7a87-2231-421c-bd70-659f8a89afe9" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Black Widow (2021 film) - Wikipedia' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1384, 259, 51, 35" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-label' tag='LABEL' type='' class='vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet' aaname=' &amp;#x9;' check:innerText='Tools' /&gt;" Guid="3c3c4fc4-af70-4942-bcfe-573e56e97a3d" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="069c34db2c03326231725faa377575a9.png" xmlns="">0BI73Uql7n0O1hqD2eaLCKQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

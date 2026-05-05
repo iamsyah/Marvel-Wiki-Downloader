@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="djvymIFZMEi2Y8rGR2EEfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/Black_Widow_(2021_film)" CVScreenId="588ef1a0-63b0-4ff3-a5d1-781848669270" CvTextArea="1268, 662, 115, 14" CvTextArgument="Download as PDF" CvType="Text" DesignTimeRectangle="1269, 661, 113, 16" DesignTimeScaleFactor="1" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='coll-download-as-rl' tag='SPAN' type='' class='' /&gt;" Guid="e903faf8-d037-40de-b10b-774d1b2d45c2" ImageBase64="" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Black Widow (2021 film) - Wikipedia' /&gt;" SearchSteps="FuzzySelector, CV" Version="V4" Visibility="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7131e50bd204b64259aad4a7db727cbf.png" xmlns="">0SxOSxhf9UE2ur0nlJmpGqw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

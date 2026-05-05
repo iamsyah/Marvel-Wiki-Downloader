@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ZHsV6nE630airLbNd9MDtg",
+  "Reference": "3SxykvBvD0uhXt6I4iYMgw/ZHsV6nE630airLbNd9MDtg",
+  "ParentRef": "3SxykvBvD0uhXt6I4iYMgw/UGBORVVCZU2QRMuKt1rxeg",
+  "Created": "2026-04-29T04:16:38.1462527Z",
+  "Updated": "2026-04-29T04:16:38.1462527Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=24.10.18.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=24.12.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

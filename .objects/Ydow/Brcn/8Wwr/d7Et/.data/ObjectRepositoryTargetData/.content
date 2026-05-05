@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RPtc9GwfT0efVTTDwpvNPA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/Black_Widow_(2021_film)" DesignTimeRectangle="1466, 327, 63, 44" DesignTimeScaleFactor="1.25" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' type='checkbox' class='vector-dropdown-checkbox ' aaname='Tools &amp;#x9;' /&gt;" Guid="99507307-ab30-40d5-8295-067a69d89a4c" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Black Widow (2021 film) - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1466, 327, 63, 45" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-label' tag='LABEL' type='' class='vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet' aaname=' &amp;#x9;' check:innerText='Tools' /&gt;" Guid="920db593-7060-4097-996c-29d85e64588e" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="1352, 327, 94, 47" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='ca-history' tag='A' type='' class='' aaname='View history' check:innerText='View history' /&gt;" Guid="0b17d6ad-ebf8-4fc7-b01a-d24d9f45d538" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="4b773a8fb734d93437bec4b0629cc46d.png" xmlns="">0PL-nZpKvtkWoZ5izLJDJuA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

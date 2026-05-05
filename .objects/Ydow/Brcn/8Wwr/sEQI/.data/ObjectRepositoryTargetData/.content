@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ntaWo0gSmUSd16Hubjpdag" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/Black_Widow_(2021_film)" DesignTimeRectangle="1303, 840, 141, 21" DesignTimeScaleFactor="1.25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='coll-download-as-rl' tag='SPAN' type='' class='' aaname='Download as PDF' check:innerText='Download as PDF' /&gt;" Guid="52142a49-2a1a-4a5e-8d68-47f06596a16e" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Black Widow (2021 film) - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1303, 833, 187, 36" ElementType="Text" FuzzySelectorArgument="&lt;webctrl parentid='coll-download-as-rl' tag='A' type='' class='' aaname='Download as PDF' check:innerText='Download as PDF' /&gt;" Guid="7cb85ba5-f594-4a44-8885-1cd7cdce78fb" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b0aa59bb8c78c7884f4f7f05a3cfaef7.png" xmlns="">0AtlccYYGIEW06gk7L-LTPQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

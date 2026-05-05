@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="K0w3Z5L_rEO7-6vJ6xuOvQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films" DesignTimeRectangle="1215, 249, 63, 43" DesignTimeScaleFactor="1.25" ElementType="CheckBox" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-checkbox' tag='INPUT' type='checkbox' class='vector-dropdown-checkbox ' aaname='Tools &amp;#x9;' /&gt;" Guid="a17152f1-aa0a-49f9-9864-311fea99e5d1" ScopeSelectorArgument="&lt;html app='msedge.exe' title='List of Marvel Cinematic Universe films - Wikipedia' /&gt;" SearchSteps="FuzzySelector" Version="V4" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1215, 249, 63, 44" ElementType="Text" FuzzySelectorArgument="&lt;webctrl id='vector-page-tools-dropdown-label' tag='LABEL' type='' class='vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet' aaname=' &amp;#x9;' check:innerText='Tools' /&gt;" Guid="e0e3d26d-a203-4dd4-81fa-3014eb4d16ce" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="b8e7fa9be12d62bdf2548f519277860c.png" xmlns="">0JL-wBNfOwEedzQSjA__dTg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
